@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Nothing Island</string>
+    <string name="notification_listener_label">Nothing Island notification previews</string>
+    <string name="accessibility_description">Lets Nothing Island draw above the status bar so it can cover the status icons and be tapped there. It does not read your screen or any app.</string>
+</resources>
