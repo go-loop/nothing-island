@@ -52,6 +52,8 @@ internal object IslandConstants {
     const val KEY_CUTOUT_HEIGHT_DP = "cutout_height_dp"
     const val KEY_CUTOUT_CENTER_Y_DP = "cutout_center_y_dp"
     const val KEY_ALIGNED_V4 = "aligned_v4"
+    /** Set once the first-run guide has been finished or skipped, so it is shown only once. */
+    const val KEY_ONBOARDED = "onboarding_done"
 
     // Used until the cut-out has been measured once.
     const val DEFAULT_CUTOUT_WIDTH_DP = 26f
