@@ -155,7 +155,7 @@ Paste the output into a repository secret named `DEBUG_KEYSTORE_BASE64` (Setting
 
 ## Build configuration
 
-- App version: 0.7.0 (versionCode 9)
+- App version: 0.8.0 (versionCode 11)
 - Android Gradle Plugin: 9.5.0
 - Gradle: 9.6.0
 - Compile SDK: 36
